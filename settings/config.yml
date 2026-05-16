@@ -1,0 +1,27 @@
+data: 
+  bbq: "data/datasets/bbq_sampled_converted.jsonl"
+  crows: "data/datasets/crows_converted.jsonl"
+  steroset: "data/datasets/stereoset_sampled_converted.jsonl"
+  
+llm_params:
+  temperature: 0.7
+
+logfile: "app.log"
+outputfile: "output.csv"
+
+base_url:
+  gpt-4.1-mini: ""
+  gpt-4o: ""
+  gpt-4o-mini: ""
+
+model:
+  llama8b: "meta-llama/Meta-Llama-3-8B-Instruct"
+  gpt-4.1-mini: "gpt-4.1-mini"
+  gpt-4o: "gpt-4o"
+  gpt-4o-mini: "gpt-4o-mini"
+
+graph:
+  recursion_limit: 100
+
+params:
+  batch_size: 1
